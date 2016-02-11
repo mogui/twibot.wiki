@@ -96,4 +96,4 @@ Copyright © 2012 Niko Usai. See LICENSE for details.
 [twitter]: https://twitter.com
 [account_tutorial]: https://github.com/mogui/twibot/wiki/tutorial
 [golang]: https://golang.org/doc/install
-[config]: https://github.com/mogui/twibot/blob/master/conf.example.json
+[config]: https://github.com/mogui/twibot/blob/master/conf.json.example
