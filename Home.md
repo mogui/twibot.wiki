@@ -88,7 +88,7 @@ twibot comes with some bundled *special* commands over the On Direct Message cha
 Any form of contribution is welcome and appreciated, though I prefer the standard pull-request flow. Thanks
 
 ## Copyright
-Copyright © 2012 Niko Usai. See LICENSE for details.   
+Copyright © 2016 Niko Usai. See LICENSE for details.   
 
 
 
