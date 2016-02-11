@@ -89,7 +89,6 @@ Any form of contribution is welcome and appreciated, though I prefer the standar
 
 ## Copyright
 Copyright © 2012 Niko Usai. See LICENSE for details.   
-WAMP is trademark of [Tavendo GmbH][tavendo].
 
 
 
