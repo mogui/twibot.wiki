@@ -15,5 +15,5 @@
 ![](https://i.imgur.com/jeVM6Ze.png)
 
 
-5. Switch to **Keys and Access Token** tab and copy to your conig json the 4 needed keys
+5. Switch to **Keys and Access Token** tab and copy to your config json the 4 needed keys
 6. You're done! happy bot!
